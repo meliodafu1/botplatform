@@ -28,8 +28,9 @@
   .menu svg{width:22px;height:22px}
   .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px}
   .logo img{width:36px;height:36px;display:block}
-  nav .links{display:flex;gap:26px;color:var(--muted);font-size:15px}
-  nav .links a:hover{color:var(--text)}
+  nav .links{display:flex;gap:26px;color:#fff;font-size:15px}
+  nav .links a{transition:color .2s}
+  nav .links a:hover,nav .links a:focus-visible{color:var(--accent2)}
 
   .hero{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:40px;padding:40px 0 30px}
   .hero-text{text-align:left}
