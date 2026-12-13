@@ -31,6 +31,8 @@
   nav .links{display:flex;gap:26px;color:#fff;font-size:15px}
   nav .links a{transition:color .2s}
   nav .links a:hover,nav .links a:focus-visible{color:var(--accent2)}
+  nav .links a.navcta{padding:7px 18px;margin:-7px 0;border-radius:99px;font-weight:600;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;transition:filter .2s,transform .2s}
+  nav .links a.navcta:hover,nav .links a.navcta:focus-visible{color:#fff;filter:brightness(1.15);transform:translateY(-1px)}
 
   .hero{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:40px;padding:40px 0 30px}
   .hero-text{text-align:left}
@@ -44,8 +46,6 @@
   .btn.ghost{background:transparent;border:1px solid var(--line);color:var(--text);margin-left:8px}
   .btn:hover{filter:brightness(1.12)}
   .hero .btn.primary{margin-top:32px}
-  .cta{text-align:center;margin-top:48px}
-
   section{padding:60px 0}
   h2{font-size:30px;text-align:center;letter-spacing:-.01em}
   .sub{text-align:center;color:var(--muted);margin:8px auto 40px;max-width:520px}
@@ -100,6 +100,7 @@
     nav.open .links{display:flex}
     nav .links a{padding:14px 0;font-size:17px;border-bottom:1px solid #ffffff10}
     nav .links a:last-child{border:0}
+    nav .links a.navcta{margin:12px 0 0;padding:12px 0;text-align:center;font-size:16px}
   }
   #hero3d{height:460px;width:100%;max-width:640px;justify-self:center;user-select:none;
     background:radial-gradient(closest-side,#4f7bff33,transparent 75%)}
@@ -181,7 +182,7 @@
   <nav>
     <a class="logo" href="#"><img src="images/logo.svg" alt="">AI Trading Platform</a>
     <button class="menu" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-    <div class="links" id="links"><a href="#sites">Websites</a><a href="#how">How it works</a></div>
+    <div class="links" id="links"><a href="#sites">Websites</a><a href="#how">How it works</a><a href="#help" class="navcta">Contact me</a></div>
   </nav>
 
   <header class="hero">
@@ -207,7 +208,6 @@
       <div class="step reveal"><div class="node"><svg class="i"><use href="#coins"/></svg><em>4</em></div><b>Top up</b><p>Add only the amount you are comfortable with.</p></div>
       <div class="step reveal"><div class="node"><svg class="i"><use href="#bot"/></svg><em>5</em></div><b>Explore &amp; activate robot</b><p>Browse the available bots and switch one on.</p></div>
     </div>
-    <div class="cta reveal"><a class="btn primary" href="#help"><svg class="i"><use href="#mail"/></svg> Contact me</a></div>
   </section>
 
   <section id="help">
