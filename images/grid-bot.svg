@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-label="Grid Bot">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b4bff"/><stop offset=".55" stop-color="#0a2fc4"/><stop offset="1" stop-color="#0a1c7a"/>
+    </linearGradient>
+    <linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfd8ec"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe0ff"/><stop offset="1" stop-color="#6fa8ee"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfe6ff"/><stop offset="1" stop-color="#8fbcf4"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#7df3ff"/><stop offset="1" stop-color="#7df3ff" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#00104a" flood-opacity=".45"/></filter>
+  </defs>
+
+  <!-- background -->
+  <rect width="800" height="430" fill="url(#bg)"/>
+  <path d="M-20 330C150 290 300 120 520 60S800 70 840 10V-20H-20Z" fill="#fff" opacity=".06"/>
+  <path d="M-20 430C200 380 420 260 560 150S780 60 840 110V430Z" fill="#00d0ff" opacity=".10"/>
+  <path d="M440 -20C500 90 640 150 840 150" fill="none" stroke="#33d6ff" stroke-width="3" opacity=".7"/>
+  <path d="M520 -20C560 70 680 120 840 118" fill="none" stroke="#5ae0ff" stroke-width="2" opacity=".45"/>
+  <path d="M-20 250C120 230 200 140 260 -20" fill="none" stroke="#1d6bff" stroke-width="30" opacity=".35"/>
+
+  <g filter="url(#shadow)">
+    <!-- antennas -->
+    <ellipse cx="292" cy="112" rx="13" ry="36" transform="rotate(-18 292 112)" fill="url(#blue)"/>
+    <ellipse cx="508" cy="112" rx="13" ry="36" transform="rotate(18 508 112)" fill="url(#blue)"/>
+    <!-- ear pods -->
+    <circle cx="288" cy="196" r="34" fill="url(#blue)"/>
+    <circle cx="512" cy="196" r="34" fill="url(#blue)"/>
+
+    <!-- arms -->
+    <ellipse cx="268" cy="292" rx="62" ry="22" transform="rotate(-18 268 292)" fill="url(#white)"/>
+    <circle cx="214" cy="274" r="24" fill="url(#blue)"/>
+    <ellipse cx="532" cy="292" rx="62" ry="22" transform="rotate(18 532 292)" fill="url(#white)"/>
+    <circle cx="586" cy="274" r="24" fill="url(#blue)"/>
+
+    <!-- body -->
+    <path d="M330 282h140a34 34 0 0 1 34 34v8c0 62-44 100-104 100s-104-38-104-100v-8a34 34 0 0 1 34-34Z" fill="url(#body)"/>
+    <path d="M340 372c18 14 40 20 60 20s42-6 60-20c-6 30-28 44-60 44s-54-14-60-44Z" fill="url(#white)"/>
+    <circle cx="400" cy="334" r="30" fill="url(#glow)"/>
+    <circle cx="400" cy="334" r="15" fill="#4fd0ff" stroke="#e8fbff" stroke-width="4"/>
+
+    <!-- head -->
+    <rect x="296" y="108" width="208" height="170" rx="66" fill="url(#white)"/>
+    <rect x="314" y="128" width="172" height="130" rx="44" fill="#15171d"/>
+    <rect x="314" y="128" width="172" height="130" rx="44" fill="none" stroke="#ffffff22" stroke-width="2"/>
+    <!-- screen corner brackets -->
+    <g fill="none" stroke="#7df3ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M334 160v-10h10M466 160v-10h-10"/>
+      <path d="M334 236v10h10M466 236v10h-10"/>
+    </g>
+    <!-- happy eyes -->
+    <g fill="none" stroke="#7df3ff" stroke-width="9" stroke-linecap="round">
+      <path d="M352 210q17-28 34 0"/>
+      <path d="M414 210q17-28 34 0"/>
+    </g>
+  </g>
+</svg>

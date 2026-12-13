@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="DyDo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff5a4d"/>
+      <stop offset="1" stop-color="#d4141c"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="120" fill="url(#g)"/>
+  <rect x="96" y="96" width="320" height="320" rx="96" fill="#fff"/>
+  <path d="M196 160h64c53 0 88 38 88 96s-35 96-88 96h-64z" fill="#e0262d"/>
+  <path d="M236 200v112h24c30 0 48-21 48-56s-18-56-48-56z" fill="#fff"/>
+</svg>
