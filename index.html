@@ -233,9 +233,9 @@
 <script>
 /* ===== EDIT YOUR WEBSITES HERE ===== */
 const SITES = [
-  { img:"images/grid-bot.svg", name:"Grid Bot", desc:"A short description of what this website does and who it's for.", url:"https://ph-gr.com/register?code=SQGGCC", icon:"chart", tags:["Dashboard","Tools"], g:"linear-gradient(135deg,#7c6cff,#5b8bff)" },
-  { img:"images/dydo.svg", logo:true,name:"DyDo", desc:"Replace this text with your own description and swap in the real link.", url:"https://phdydo.com/register?code=YAEWU7", icon:"cart", tags:["Store","Shop"], g:"linear-gradient(135deg,#22d3ee,#3b82f6)" },
-  { img:"images/bellroy.svg", logo:true, name:"Bellroy",desc:"Add as many cards as you like — each gets its own QR code automatically.", url:"https://www.nasclee.com/register.do?ref=DHPRHDQA4G", icon:"globe", tags:["Blog","News"], g:"linear-gradient(135deg,#f472b6,#fb923c)" },
+  { img:"images/grid-bot.svg", name:"Grid Bot", url:"https://ph-gr.com/register?code=SQGGCC", icon:"chart", tags:["Dashboard","Tools"], g:"linear-gradient(135deg,#7c6cff,#5b8bff)" },
+  { img:"images/dydo.svg", logo:true,name:"DyDo", url:"https://phdydo.com/register?code=YAEWU7", icon:"cart", tags:["Store","Shop"], g:"linear-gradient(135deg,#22d3ee,#3b82f6)" },
+  { img:"images/bellroy.svg", logo:true, name:"Bellroy", url:"https://www.nasclee.com/register.do?ref=DHPRHDQA4G", icon:"globe", tags:["Blog","News"], g:"linear-gradient(135deg,#f472b6,#fb923c)" },
 ];
 /* =================================== */
 
@@ -248,7 +248,6 @@ $('cards').innerHTML = SITES.map((s,i) => `
     ${s.img ? `<div class="thumb ${s.logo ? 'logo' : ''}"><img src="${esc(s.img)}" alt="${esc(s.name)}"></div>`
             : `<div class="ico" style="--g:${s.g}">${icon(s.icon)}</div>`}
     <h3>${esc(s.name)}</h3>
-    <p>${esc(s.desc)}</p>
     <div class="actions">
       <a class="btn visit" href="${esc(s.url)}" target="_blank" rel="noopener">Register now ${icon('arrow')}</a>
       <button class="btn qr" data-qr="${i}" aria-label="Show QR code for ${esc(s.name)}">${icon('qr')}</button>
